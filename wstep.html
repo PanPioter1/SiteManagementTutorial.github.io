@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>szkoła administracji stronami</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header id="head">
+        <h1 id="name">Szkoła administracji stronami</h1>
+        <img src="photos/menu.png" id="menu" onclick="toggleMenu(true)">
+    </header>
+    <div id="sideNav">
+        <a href="javascript:void(0)" id="closebtn" onclick="closeMenu(true)">&times;</a>
+        <a href="wstep.html">wstęp</a>
+        <div id="serverdropdown">
+            <a id="serverdropbtn" onclick="toggleServerDropdown()">serwery</a>
+            <div id="dropdown-server-content">
+                <a href="xampp.html">xampp</a>
+                <a href="wamp.html">WampServer</a>
+            </div>
+        </div>
+        <div id="cmsdropdown">
+            <a id="cmsdropbtn" onclick="toggleCMSDropdown()">CMS</a>
+            <div id="dropdown-cms-content">
+                <a href="wordpress.html">WordPress</a>
+                <a href="joomla.html">Joomla</a>
+            </div>
+        </div>
+    </div>
+    <div id="main">
+        <h1>wstęp</h1>
+
+        <h2 id="text1">co to CMS?</h2>
+        <h3 id="description">
+            cms to skrót od Content Management System. jest to oprogramowanie, które pozwala na
+            łatwe tworzenie oraz zarządzanie treścią na stronie internetowej. ułatwia dodawanie, edycję
+            i publikowanie tekstu, grafik oraz innych elementów bez konieczności znajomości
+            języków programowania
+        </h3>
+        
+        <h2 id="text1">funkcje CMS</h2>
+        <h3 id="description">
+            <ul>
+                <li>dodawanie i edycja treści</li>
+                <li>zarządzanie elementami strony</li>
+                <li>tworzenie szablonów graficznych</li>
+                <li>Tworzenie i edytowanie szablonów i interfejsu użytkownika</li>
+            </ul>
+        </h3>
+
+        <h2 id="text1">zalety CMS</h2>
+        <h3 id="description">
+            <ul>
+                <li>łatwość obsługi</li>
+                <li>brak konieczności znajomości programowania</li>
+                <li>szybkie tworzenie i publikowanie treści</li>
+                <li>możliwość współpracy wielu użytkowników</li>
+            </ul>
+        </h3>
+
+        <h2 id="text1">przykłady popularnych CMS</h2>
+        <h3 id="description">
+            <ul>
+                <li>WordPress</li>
+                <li>Joomla</li>
+                <li>Drupal</li>
+                <li>Wix</li>
+            </ul>
+        </h3>
+    </div>
+    <script src="scripts/menu.js"></script>
+    <script src="scripts/serverDropdown.js"></script>
+    <script src="scripts/cmsDropdown.js"></script>
+</body>
+</html>

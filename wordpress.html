@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>szkoła administracji stronami</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="head">
+        <h1 id="name">Szkoła administracji stronami</h1>
+        <img src="photos/menu.png" id="menu" onclick="toggleMenu(true)">
+    </header>
+    <div id="sideNav">
+        <a href="javascript:void(0)" id="closebtn" onclick="closeMenu(true)">&times;</a>
+        <a href="wstep.html">wstęp</a>
+        <div id="serverdropdown">
+            <a id="serverdropbtn" onclick="toggleServerDropdown()">serwery</a>
+            <div id="dropdown-server-content">
+                <a href="xampp.html">xampp</a>
+                <a href="wamp.html">WampServer</a>
+            </div>
+        </div>
+        <div id="cmsdropdown">
+            <a id="cmsdropbtn" onclick="toggleCMSDropdown()">CMS</a>
+            <div id="dropdown-cms-content">
+                <a href="wordpress.html">WordPress</a>
+                <a href="joomla.html">Joomla</a>
+            </div>
+        </div>
+    </div>
+    <div id="main">
+        <h1>wstęp</h1>
+        <h2 id="text1">co to WordPress?</h2>
+        <h3 id="description">
+            WordPress to najpopularniejszy system zarządzania treścią (CMS) na świecie. Jest
+            darmowy, otwartoźródłowy i umożliwia łatwe tworzenie oraz zarządzanie stronami internetowymi.
+        </h3>
+        
+        <h2 id="text1">funkcje WordPress</h2>
+        <h3 id="description">
+            <ul>
+                <li>Łatwe tworzenie i edycja treści</li>
+                <li>Obsługa motywów i wtyczek</li>
+                <li>Możliwość tworzenia blogów, sklepów internetowych i stron firmowych</li>
+                <li>Wsparcie dla wielu języków</li>
+            </ul>
+        </h3>
+
+        <h2 id="text1">zalety WordPress</h2>
+        <h3 id="description">
+            <ul>
+                <li>Intuicyjny interfejs użytkownika</li>
+                <li>Duża społeczność i wsparcie techniczne</li>
+                <li>Możliwość dostosowania wyglądu i funkcjonalności strony</li>
+                <li>Regularne aktualizacje i bezpieczeństwo</li>
+            </ul>
+        </h3>
+
+        <h1>instalacja i zarządzanie</h1>
+        <h2 id="text1">jak zainstalować WordPress?</h2>
+        <h3 id="description">
+            <ol>
+                <li>Pobierz WordPress ze strony oficjalnej (<a href="https://wordpress.org/download/" target="_blank">wordpress.org</a>).</li>
+                <li>Rozpakuj pliki i umieść je w katalogu serwera (np. w folderze htdocs dla XAMPP).</li>
+                <li>Utwórz bazę danych MySQL dla WordPress.</li>
+                <li>Skonfiguruj plik wp-config.php, wpisując dane bazy danych.</li>
+                <li>Uruchom instalację poprzez przeglądarkę, wpisując adres URL swojej strony.</li>
+            </ol>
+        </h3>
+        <h2 id="text1">zarządzanie WordPress</h2>
+        <h3 id="description">
+            <ol>
+                <li>Zaloguj się do panelu administracyjnego WordPress (zwykle dostępnego pod adresem /wp-admin).</li>
+                <li>Dodawaj i edytuj wpisy oraz strony.</li>
+                <li>Zarządzaj motywami i wtyczkami, aby dostosować wygląd i funkcjonalność strony.</li>
+                <li>Regularnie aktualizuj WordPress, motywy i wtyczki dla bezpieczeństwa.</li>
+                <li>Twórz kopie zapasowe bazy danych i plików strony.</li>
+            </ol>
+        </h3>
+
+        <h2 id="text1">poradnik instalacji WordPress z xampp</h2>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/rSm0xo75SBQ?si=tp8OXcxIYkbIAGT6" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+        <h2 id="text1">poradnik instalacji WordPress z wamp</h2>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/aMVxKgt3adg?si=nDPJfJDv1WwzIEKr" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <script src="scripts/menu.js"></script>
+    <script src="scripts/serverDropdown.js"></script>
+    <script src="scripts/cmsDropdown.js"></script>
+</body>
+</html>

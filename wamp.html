@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>szkoła administracji stronami</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="head">
+        <h1 id="name">Szkoła administracji stronami</h1>
+        <img src="photos/menu.png" id="menu" onclick="toggleMenu(true)">
+    </header>
+    <div id="sideNav">
+        <a href="javascript:void(0)" id="closebtn" onclick="closeMenu(true)">&times;</a>
+        <a href="wstep.html">wstęp</a>
+        <div id="serverdropdown">
+            <a id="serverdropbtn" onclick="toggleServerDropdown()">serwery</a>
+            <div id="dropdown-server-content">
+                <a href="xampp.html">xampp</a>
+                <a href="wamp.html">WampServer</a>
+            </div>
+        </div>
+        <div id="cmsdropdown">
+            <a id="cmsdropbtn" onclick="toggleCMSDropdown()">CMS</a>
+            <div id="dropdown-cms-content">
+                <a href="wordpress.html">WordPress</a>
+                <a href="joomla.html">Joomla</a>
+            </div>
+        </div>
+    </div>
+    <div id="main">
+        <h1>wstęp</h1>
+
+        <h2 id="text1">co to WampServer?</h2>
+        <h3 id="description">
+            WampServer to darmowy pakiet oprogramowania, który umożliwia łatwe uruchomienie serwera WWW na komputerze lokalnym. Zawiera Apache, MySQL i PHP, co pozwala na tworzenie i testowanie aplikacji internetowych bez potrzeby posiadania zewnętrznego serwera.
+        </h3>
+
+        <h1>instalacja i zarządzanie</h1>
+
+        <h2 id="text1">jak zainstalować WampServer?</h2>
+        <h3 id="description">
+            <ol>
+                <li>Aby zainstalować WampServer, należy pobrać instalator ze strony oficjalnej projektu (<a href="https://www.wampserver.com/en/" target="_blank">wampserver.com</a>).</li>
+                <li>Po pobraniu, uruchom instalator.</li>
+                <li>Wybierz katalog, w którym chcesz zainstalować WampServer (domyślnie C:\wamp64).</li>
+                <li>Wybierz wersję PHP, którą chcesz zainstalować.</li>
+                <li>Kliknij "Install" i poczekaj na zakończenie instalacji.</li>
+                <li>Po zakończeniu instalacji, uruchom WampServer.</li>
+            </ol>
+        </h3>
+
+        <h2 id="text1">zarządzanie aplikacją WampServer oraz jej komponentami</h2>
+        <h3 id="description">
+            <ol>
+                <li>W panelu sterowania WampServer, możesz uruchomić lub zatrzymać serwer Apache i MySQL.</li>
+                <li>Aby uzyskać dostęp do panelu administracyjnego, otwórz przeglądarkę i wpisz adres http://localhost.</li>
+                <li>Aby uzyskać dostęp do phpMyAdmin (zarządzanie bazami danych), wpisz adres http://localhost/phpmyadmin.</li>
+                <li>Aby dodać nową stronę internetową, umieść pliki w katalogu "www" w katalogu instalacyjnym WampServer (domyślnie C:\wamp64\www).</li>
+            </ol>
+        </h3>
+
+        <h2 id="text1">poradnik instalacji wamp</h2>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/jJKL-0guwa0?si=voupr7DrHTCHvxy8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <script src="scripts/menu.js"></script>
+    <script src="scripts/serverDropdown.js"></script>
+    <script src="scripts/cmsDropdown.js"></script>
+</body>
+</html>

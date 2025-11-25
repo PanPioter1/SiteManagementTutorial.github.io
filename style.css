@@ -1,0 +1,108 @@
+#head
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #4e4ee7;
+    color: white;
+    width: 100%;
+    border-radius: 20px;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+#name
+{
+    font-size: 50;
+}
+
+body
+{
+    background-color: #9b9b9b80;
+    align-items: center;
+}
+
+#menu
+{
+    height: 50px;
+    margin-right: 20px;
+    transition: 0.8s;
+}
+
+#main
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+    border-color: black;
+    border-radius: 20px;
+    border: solid;
+    margin-top: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #03afafb0;
+}
+#text1
+{
+    line-height: 0;
+}
+#description
+{
+    font-size: 20px;
+    margin: 10px;
+    text-align: center;
+}
+#sideNav
+{
+    border: solid;
+    border-radius: 20px;
+    background-color: black;
+    width: 0;
+    position: fixed;
+    right: -15px;
+    overflow-x: hidden;
+    transition: 0.8s;
+    height: 88%;
+    margin-top: 5px;
+}
+
+#sideNav a
+{
+    padding: 8px 8px 8px 32px;
+    text-decoration: none;
+    font-size: 25px;
+    color: #818181;
+    display: block;
+}
+
+#sideNav a:hover
+{
+    color: #f1f1f1;
+}
+
+#serverdropdown, #cmsdropdown
+{
+    position: relative;
+}
+
+#serverdropbtn, #cmsdropbtn
+{
+    padding: 10px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+}
+
+#dropdown-server-content, #dropdown-cms-content
+{
+    display: none;
+    margin-left: 30px;
+}
+
+#dropdown-server-content a, #dropdown-cms-content a
+{
+    padding: 8px 8px 8px 32px;
+    display: block;
+}

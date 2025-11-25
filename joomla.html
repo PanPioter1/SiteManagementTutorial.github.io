@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>szkoła administracji stronami</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="head">
+        <h1 id="name">Szkoła administracji stronami</h1>
+        <img src="photos/menu.png" id="menu" onclick="toggleMenu(true)">
+    </header>
+    <div id="sideNav">
+        <a href="javascript:void(0)" id="closebtn" onclick="closeMenu(true)">&times;</a>
+        <a href="wstep.html">wstęp</a>
+        <div id="serverdropdown">
+            <a id="serverdropbtn" onclick="toggleServerDropdown()">serwery</a>
+            <div id="dropdown-server-content">
+                <a href="xampp.html">xampp</a>
+                <a href="wamp.html">WampServer</a>
+            </div>
+        </div>
+        <div id="cmsdropdown">
+            <a id="cmsdropbtn" onclick="toggleCMSDropdown()">CMS</a>
+            <div id="dropdown-cms-content">
+                <a href="wordpress.html">WordPress</a>
+                <a href="joomla.html">Joomla</a>
+            </div>
+        </div>
+    </div>
+    <div id="main">
+        <h1>wstęp</h1>
+        <h2 id="text1">co to Joomla?</h2>
+        <h3 id="description">
+            Joomla to popularny system zarządzania treścią (CMS), który umożliwia tworzenie i zarządzanie stronami internetowymi. 
+            Jest darmowy, otwartoźródłowy i oferuje wiele funkcji, które ułatwiają tworzenie i edycję treści.
+        </h3>
+
+        <h2 id="text1">funkcje Joomla</h2>
+        <h3 id="description">
+            <ul>
+                <li>Łatwe tworzenie i edycja treści</li>
+                <li>Obsługa motywów i rozszerzeń</li>
+                <li>Możliwość tworzenia blogów, sklepów internetowych i stron firmowych</li>
+                <li>Wsparcie dla wielu języków</li>
+            </ul>
+        </h3>
+
+        <h1>instalacja i zarządzanie</h1>
+        <h2 id="text1">jak zainstalować Joomla?</h2>
+        <h3 id="description">
+            <ol>
+                <li>Pobierz najnowszą wersję Joomla ze strony oficjalnej projektu (<a href="https://www.joomla.org/" target="_blank">joomla.org</a>).</li>
+                <li>Rozpakuj pobrany plik i skopiuj zawartość do katalogu serwera WWW (np. c:\xampp\htdocs\joomla).</li>
+                <li>Utwórz bazę danych MySQL dla Joomla w phpMyAdmin.</li>
+                <li>Otwórz przeglądarkę i wpisz adres URL, gdzie zainstalowałeś Joomla (np. http://localhost/joomla).</li>
+                <li>Postępuj zgodnie z instrukcjami instalatora, podając dane bazy danych i konfigurując administratora.</li>
+            </ol>
+        </h3>
+        <h2 id="text1">zarządzanie aplikacją Joomla oraz jej komponentami</h2>
+        <h3 id="description">
+            <ol>
+                <li>Po zakończeniu instalacji, zaloguj się do panelu administracyjnego Joomla (np. http://localhost/joomla/administrator).</li>
+                <li>W panelu możesz zarządzać artykułami, kategoriami, menu i innymi elementami strony.</li>
+                <li>Aby zainstalować nowe rozszerzenia (komponenty, moduły, wtyczki), przejdź do "Rozszerzenia" > "Zarządzaj" > "Instaluj".</li>
+                <li>Możesz dostosować wygląd strony poprzez instalację motywów i szablonów.</li>
+            </ol>
+        </h3>
+        <h2 id="text1">poradnik instalacji Joomla z xampp</h2>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/CdgLlnubAzw?si=l5TsGe_vTjdBvRY0" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <h2 id="text1">poradnik instalacji Joomla z wamp</h2>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/KCg0BdBtD6k?si=mByG-yhVY3ht6bWZ" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <script src="scripts/menu.js"></script>
+    <script src="scripts/serverDropdown.js"></script>
+    <script src="scripts/cmsDropdown.js"></script>
+</body>
+</html>
